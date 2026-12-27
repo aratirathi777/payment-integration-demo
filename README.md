@@ -44,3 +44,6 @@ gateway means replacing that one component and adding signature verification on 
   late webhook status nahi badal sakta."
 - "Real gateway jodte time webhook par signature verify karungi aur secret env variable me rakhungi,
   code me nahi."
+
+## Contributors
+- **Arati Rathi** ([@aratirathi777](https://github.com/aratirathi777)) — design, implementation and tests. Portfolio project, built to demonstrate production patterns from insurance and payments work.
